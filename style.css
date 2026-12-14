@@ -1,0 +1,122 @@
+
+#name{
+    display:inline-block;
+    position:relative;
+    left:15px;
+    
+}
+.ele{
+    text-decoration: none;
+    color:black;
+    position:relative;
+    left:900px;
+}
+a:hover{
+    text-decoration: underline;
+    color:darkslateblue;
+}
+#dark{
+    position:relative;
+    left:1020px;   
+}
+#home{
+    position:relative;
+    left: 900px;
+}
+#about{
+    position:relative;
+    left: 920px;
+}
+#Education{
+    position:relative;
+    left: 940px;
+}
+
+#Skills{
+    position:relative;
+    left: 960px;
+}
+
+#projects{
+    position:relative;
+    left: 980px;
+}
+#Contact{
+    position:relative;
+    left: 1000px;
+}
+pre{
+    font-family: 'Times New Roman', Times, serif;
+}
+#Name{
+    color:darkslateblue;
+    position: relative;
+    left:10px;
+}
+#heart{
+    position: relative;
+    left:15px;
+}
+h1{
+    display: inline-block;
+    font-size: 80px;;
+}
+
+button{
+    color:darkslateblue;
+    border-radius: 1000px;
+    border-color: darkslateblue;
+    background-color: white;
+    padding: 15px;
+}
+button:hover{
+    background-color: darkslateblue;
+    color:white;
+    border-radius: 50px;
+    border-color: darkslateblue;
+}
+#navbar{
+    border-bottom: 1px solid darkgray;
+}
+body{
+    position:relative;
+    left:15px;
+    background-image: url("copy.png");
+    background-size: cover;
+}
+#Home{
+    position: relative;
+    
+
+}
+#photo {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+.hero{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#me{
+    color:darkslateblue;
+}
+p{
+    max-width:850px;
+    line-height: 1.8;
+}
+
+#programming li {
+    list-style: none;
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+#cg{
+    color:darkslateblue;
+}
+h2{
+    color:darkslateblue;
+}
